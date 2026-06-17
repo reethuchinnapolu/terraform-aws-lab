@@ -4,4 +4,9 @@ provider "aws" {
 
 resource "aws_s3_bucket" "demo" {
   bucket = "rithu-demo-337930178825"
+
+  tags = {
+    Name = "Rithu-Lab"
+    Environment = "Dev"
+  }
 }
